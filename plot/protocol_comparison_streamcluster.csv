@@ -1,0 +1,10 @@
+Metric,MESI,MOESI,MESIF
+Memory transactions,"352,323","297,336","297,263"
+Cache-to-cache transfers,"303,002","358,020","358,062"
+Invalidations,"357,951","357,951","357,951"
+Interventions,"157,216","157,216","157,216"
+Flushes,"302,996","358,014","302,996"
+Writebacks,"148,412","148,443","148,412"
+M2S transitions,"157,216",0,"157,216"
+M2O transitions,0,"157,216",0
+Total miss rate,0.008708,0.008708,0.008708

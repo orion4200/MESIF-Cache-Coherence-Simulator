@@ -1,0 +1,9 @@
+Metric,MESIF,MOESI,Delta
+Memory transactions,"297,263","297,336",+73
+Cache-to-cache transfers,"358,062","358,020",-42
+Flushes,"302,996","358,014","+55,018"
+Writebacks,"148,412","148,443",+31
+M2S transitions,"157,216",0,"-157,216"
+M2O transitions,0,"157,216","+157,216"
+Invalidations,"357,951","357,951",+0
+Interventions,"157,216","157,216",+0
