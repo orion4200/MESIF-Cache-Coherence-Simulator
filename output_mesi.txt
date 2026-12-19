@@ -1,0 +1,295 @@
+===== SP15 506 BUS BASED CACHE Configuration =====
+L1_SIZE:		8192
+L1_ASSOC:		8
+L1_BLOCKSIZE:		64
+NUMBER OF PROCESSORS:	16
+COHERENCE PROTOCOL:	MESI 
+TRACE FILE:		streamcluster_simlarge_cleaned
+============ Simulation results (Cache 0) ============ 
+1 . number of reads:                      34344645
+2 . number of read misses:                666
+3 . number of writes:                     21765431
+4 . number of write misses:               148076
+5 . total miss rate:                      0.002651
+6 . number of writebacks:                 148412
+7 . number of M2S transitions:            117
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        297128
+10. number of cache-to-cache transfers:   26
+11. number of interventions:              117
+12. number of invalidations:              90
+13. number of flushes:                    162
+14. number of BusRds issued:              666
+15. number of BusRdXs issued:             148076
+16. number of BusUpgrs issued:            51
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 1) ============ 
+1 . number of reads:                      105117
+2 . number of read misses:                13393
+3 . number of writes:                     35122
+4 . number of write misses:               10181
+5 . total miss rate:                      0.168099
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10199
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3584
+10. number of cache-to-cache transfers:   19990
+11. number of interventions:              10199
+12. number of invalidations:              23546
+13. number of flushes:                    19964
+14. number of BusRds issued:              13393
+15. number of BusRdXs issued:             10181
+16. number of BusUpgrs issued:            9799
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 2) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13056
+3 . number of writes:                     35079
+4 . number of write misses:               10166
+5 . total miss rate:                      0.165689
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10200
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3579
+10. number of cache-to-cache transfers:   19643
+11. number of interventions:              10200
+12. number of invalidations:              23203
+13. number of flushes:                    19683
+14. number of BusRds issued:              13056
+15. number of BusRdXs issued:             10166
+16. number of BusUpgrs issued:            9529
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 3) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                12825
+3 . number of writes:                     35079
+4 . number of write misses:               10501
+5 . total miss rate:                      0.166431
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10632
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3611
+10. number of cache-to-cache transfers:   19715
+11. number of interventions:              10632
+12. number of invalidations:              23306
+13. number of flushes:                    20156
+14. number of BusRds issued:              12825
+15. number of BusRdXs issued:             10501
+16. number of BusUpgrs issued:            9666
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 4) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13270
+3 . number of writes:                     35079
+4 . number of write misses:               10611
+5 . total miss rate:                      0.170391
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10726
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3525
+10. number of cache-to-cache transfers:   20356
+11. number of interventions:              10726
+12. number of invalidations:              23861
+13. number of flushes:                    20459
+14. number of BusRds issued:              13270
+15. number of BusRdXs issued:             10611
+16. number of BusUpgrs issued:            9859
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 5) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13469
+3 . number of writes:                     35079
+4 . number of write misses:               10662
+5 . total miss rate:                      0.172175
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10719
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3818
+10. number of cache-to-cache transfers:   20313
+11. number of interventions:              10719
+12. number of invalidations:              24112
+13. number of flushes:                    20459
+14. number of BusRds issued:              13469
+15. number of BusRdXs issued:             10662
+16. number of BusUpgrs issued:            9809
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 6) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                12825
+3 . number of writes:                     35079
+4 . number of write misses:               10341
+5 . total miss rate:                      0.165290
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10473
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3516
+10. number of cache-to-cache transfers:   19650
+11. number of interventions:              10473
+12. number of invalidations:              23147
+13. number of flushes:                    19772
+14. number of BusRds issued:              12825
+15. number of BusRdXs issued:             10341
+16. number of BusUpgrs issued:            9442
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 7) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13208
+3 . number of writes:                     35079
+4 . number of write misses:               10720
+5 . total miss rate:                      0.170726
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10553
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3591
+10. number of cache-to-cache transfers:   20337
+11. number of interventions:              10553
+12. number of invalidations:              23906
+13. number of flushes:                    20183
+14. number of BusRds issued:              13208
+15. number of BusRdXs issued:             10720
+16. number of BusUpgrs issued:            9475
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 8) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                14120
+3 . number of writes:                     35079
+4 . number of write misses:               10766
+5 . total miss rate:                      0.177562
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10608
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3899
+10. number of cache-to-cache transfers:   20987
+11. number of interventions:              10608
+12. number of invalidations:              24866
+13. number of flushes:                    20809
+14. number of BusRds issued:              14120
+15. number of BusRdXs issued:             10766
+16. number of BusUpgrs issued:            10055
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 9) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13800
+3 . number of writes:                     35079
+4 . number of write misses:               10633
+5 . total miss rate:                      0.174330
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10450
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3986
+10. number of cache-to-cache transfers:   20447
+11. number of interventions:              10450
+12. number of invalidations:              24414
+13. number of flushes:                    20368
+14. number of BusRds issued:              13800
+15. number of BusRdXs issued:             10633
+16. number of BusUpgrs issued:            9747
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 10) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13643
+3 . number of writes:                     35079
+4 . number of write misses:               10844
+5 . total miss rate:                      0.174715
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10677
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3670
+10. number of cache-to-cache transfers:   20817
+11. number of interventions:              10677
+12. number of invalidations:              24467
+13. number of flushes:                    20648
+14. number of BusRds issued:              13643
+15. number of BusRdXs issued:             10844
+16. number of BusUpgrs issued:            9816
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 11) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13430
+3 . number of writes:                     35079
+4 . number of write misses:               10497
+5 . total miss rate:                      0.170719
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10473
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3774
+10. number of cache-to-cache transfers:   20153
+11. number of interventions:              10473
+12. number of invalidations:              23907
+13. number of flushes:                    20168
+14. number of BusRds issued:              13430
+15. number of BusRdXs issued:             10497
+16. number of BusUpgrs issued:            9683
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 12) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13777
+3 . number of writes:                     35079
+4 . number of write misses:               10993
+5 . total miss rate:                      0.176734
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10919
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3944
+10. number of cache-to-cache transfers:   20826
+11. number of interventions:              10919
+12. number of invalidations:              24750
+13. number of flushes:                    20994
+14. number of BusRds issued:              13777
+15. number of BusRdXs issued:             10993
+16. number of BusUpgrs issued:            10013
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 13) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13592
+3 . number of writes:                     35079
+4 . number of write misses:               10206
+5 . total miss rate:                      0.169799
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10156
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3717
+10. number of cache-to-cache transfers:   20081
+11. number of interventions:              10156
+12. number of invalidations:              23779
+13. number of flushes:                    19863
+14. number of BusRds issued:              13592
+15. number of BusRdXs issued:             10206
+16. number of BusUpgrs issued:            9669
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 14) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13297
+3 . number of writes:                     35079
+4 . number of write misses:               10468
+5 . total miss rate:                      0.169563
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            10336
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3468
+10. number of cache-to-cache transfers:   20297
+11. number of interventions:              10336
+12. number of invalidations:              23745
+13. number of flushes:                    19959
+14. number of BusRds issued:              13297
+15. number of BusRdXs issued:             10468
+16. number of BusUpgrs issued:            9502
+17. number of BusWrs issued:              0
+============ Simulation results (Cache 15) ============ 
+1 . number of reads:                      105075
+2 . number of read misses:                13004
+3 . number of writes:                     35079
+4 . number of write misses:               9873
+5 . total miss rate:                      0.163228
+6 . number of writebacks:                 0
+7 . number of M2S transitions:            9978
+8 . number of M2O transitions:            0
+9 . number of memory transactions:        3513
+10. number of cache-to-cache transfers:   19364
+11. number of interventions:              9978
+12. number of invalidations:              22852
+13. number of flushes:                    19349
+14. number of BusRds issued:              13004
+15. number of BusRdXs issued:             9873
+16. number of BusUpgrs issued:            9491
+17. number of BusWrs issued:              0
